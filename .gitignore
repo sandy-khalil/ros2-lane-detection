@@ -1,0 +1,20 @@
+# ROS build folders
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+
+# Videos
+*.mp4
+
+# Models
+*.h5
+
+# VSCode
+.vscode/
+
+# Linux
+*.swp
